@@ -1,26 +1,163 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <style>
-        * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Inter", sans-serif;
+      background-color: #000;
+      color: #fff;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    .p1 {
+      margin-top: 20px;
+      margin-left: 20px;
+      margin-right: 20px;
+      margin-bottom: 20px;
+      text-align: center;
+      font-size: 20px;
+    }
+
+    .p2 {
+      margin-top: 20px;
+      margin-left: 20px;
+      margin-right: 20px;
+      text-align: center;
+      font-size: 20px;
+
+    }
+    .p3 {
+      margin-top: 20px;
+      margin-left: 20px;
+      margin-right: 20px;
+      text-align: center;
+      font-size: 20px;
+
+    }
+    .p4 {
+      margin-top: 20px;
+      margin-left: 20px;
+      margin-right: 20px;
+      text-align: center;
+      font-size: 20px;
+
+    }
+    .p5 {
+      margin-top: 20px;
+      margin-left: 20px;
+      margin-right: 20px;
+      text-align: center;
+      font-size: 20px;
+
+    }
+    .SWT {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* height: 100vh; */
 }
 
-body {
-  font-family: "Inter", sans-serif;
-  background-color: #000;
-  color: #fff;
-  line-height: 1.6;
-  overflow-x: hidden;
+.btn {
+    position: relative;
+    top: 32px;
+    left: 0;
+    font-size: 20px;
+    text-decoration: none;
+    background: #6B21A8;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    /* transform: translateY(-550px); */
+    text-shadow: 0 0 3px #000000, 0 0 5px #000000;
+    box-shadow: 0 0 30px #6B21A8, 0 0 50px #6B21A8 ;
+            transition: transform 0.7s ease;
 }
-    </style>
+.SWT :hover {
+    transform: scale(1.2);
+            z-index: 1;
+    box-shadow: 0 0 3px white ;
+
+            
+
+}
+
+.fade {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+
+.fade.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+  </style>
 </head>
+
 <body>
-    
+  <div class="p1">
+    <p>
+✨ At AF-Visuals, we believe design is more than just colors, layouts, and fonts — it’s about creating a complete digital experience. Our journey started with a simple idea: to bring creativity and technology together in a way that makes brands stand out online. Over the years, we have refined our process, paying attention to the smallest details, because we know that even the tiniest element can make a big difference. For us, every project is an opportunity to innovate, explore new ideas, and deliver something that truly represents the vision of our clients.
+    </p>
+  </div>
+  <div class="p2">
+    <p>
+      💡 What makes us unique is our passion for blending art and strategy. We don’t just build websites that look attractive — we design platforms that solve problems, improve user experiences, and create a strong connection between brands and their audience. Every line of code, every graphic, and every animation is carefully crafted with purpose. We want visitors not just to browse your site, but to feel inspired, engaged, and motivated to take action.
+    </p>
+  </div>
+  <div class="p3">
+    <p>
+      📱 In today’s fast-paced digital world, adaptability is everything. That’s why all our designs are built with responsiveness in mind, ensuring that your website looks flawless on desktops, tablets, and smartphones alike. We know that first impressions matter, and a smooth, consistent experience across devices can build trust instantly. From faster loading times to intuitive navigation, our focus is on providing a website that’s not only modern but also reliable for long-term growth.
+    </p>
+  </div>
+  <div class="p4">
+    <p>
+      🚀 Every client we work with comes to us with unique dreams and goals — and that’s what excites us the most. Whether you’re a startup looking to establish your presence or a business aiming to rebrand with a stronger identity, our approach is always customized. We take time to understand your story, your audience, and your aspirations, then translate them into designs that deliver both visually and strategically. At AF-Visuals, your success is our success, and that’s why we go above and beyond to exceed expectations.
+    </p>
+  </div>
+  <div class="p5">
+    <p>
+      🌍 For us, AF-Visuals is more than just a design studio — it’s a creative community where ideas come alive. We see every project as an opportunity to leave a lasting impact in the digital world. Our goal is not only to design stunning websites but also to build meaningful experiences that help brands grow, connect, and inspire. With every design, we are shaping the future of digital presence — one project at a time. And we’re just getting started.
+    </p>
+  </div>
+  <div class="SWT">
+        <a href="https://wa.me/message/DBVRAMVYZQDFN1" class="btn">Start Working Together</a>
+    </div>
+    <script>
+      
+const aboutElements = [
+  document.querySelector(".p1"),
+  document.querySelector(".p2"),
+  document.querySelector(".p3"),
+  document.querySelector(".p4"),
+  document.querySelector(".p5"),
+  document.querySelector(".SWT")
+];
+
+
+aboutElements.forEach(el => el.classList.add("fade"));
+
+
+window.addEventListener("load", () => {
+  aboutElements.forEach((el, index) => {
+    setTimeout(() => {
+      el.classList.add("show");
+    }, index * 250); 
+  });
+});
+    </script>
 </body>
+
 </html>
