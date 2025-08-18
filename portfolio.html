@@ -51,7 +51,7 @@
             transform: scale(1.2);
             z-index: 1;
             border: 5px solid #000000;
-            /* box-shadow: 0 0 5px #007BFF, 0 0 10px #007BFF; */
+            box-shadow: 0 0 5px #ffffff, 0 0 10px #ffffff;
 
         }
 
@@ -79,7 +79,7 @@
             transform: scale(1.2);
             z-index: 1;
             border: 5px solid #000000;
-            /* box-shadow: 0 0 5px #007BFF, 0 0 10px #007BFF; */
+            box-shadow: 0 0 5px #ffffff, 0 0 10px #ffffff;
 
         }
 
@@ -107,7 +107,7 @@
             transform: scale(1.2);
             z-index: 1;
             border: 5px solid #000000;
-            /* box-shadow: 0 0 5px #007BFF, 0 0 10px #007BFF; */
+            box-shadow: 0 0 5px #ffffff, 0 0 10px #ffffff;
 
         }
 
@@ -143,7 +143,7 @@
             transform: scale(1.2);
             z-index: 1;
             border: 5px solid #000000;
-            /* box-shadow: 0 0 5px #007BFF, 0 0 10px #007BFF; */
+            box-shadow: 0 0 5px #ffffff, 0 0 10px #ffffff;
 
         }
 
@@ -171,7 +171,7 @@
             transform: scale(1.2);
             z-index: 1;
             border: 5px solid #000000;
-            /* box-shadow: 0 0 5px #007BFF, 0 0 10px #007BFF; */
+            box-shadow: 0 0 5px #ffffff, 0 0 10px #ffffff;
 
         }
 
@@ -199,7 +199,7 @@
             transform: scale(1.2);
             z-index: 1;
             border: 5px solid #000000;
-            /* box-shadow: 0 0 5px #007BFF, 0 0 10px #007BFF; */
+            box-shadow: 0 0 5px #ffffff, 0 0 10px #ffffff;
 
         }
 
@@ -216,6 +216,51 @@
             margin-left: 20px;
             margin-right: 20px;
             text-align: center;
+        }
+
+        .SWT {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* height: 100vh; */
+        }
+
+        .btn {
+            position: relative;
+            top: 25px;
+            left: 0;
+            font-size: 30px;
+            text-decoration: none;
+            background: #6B21A8;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            /* transform: translateY(-550px); */
+            text-shadow: 0 0 3px #000000, 0 0 5px #000000;
+            /* box-shadow: 0 0 3px white, 0 0 5px white ; */
+            transition: transform 0.7s ease;
+            box-shadow: 0 0 30px #6B21A8, 0 0 50px #6B21A8;
+
+        }
+
+        .SWT :hover {
+            transform: scale(1.2);
+            z-index: 1;
+            box-shadow: 0 0 3px white;
+
+            /* transition: transform 0.4s ease; */
+
+        }
+
+        .fade {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 1s ease, transform 1s ease;
+        }
+
+        .fade.show {
+            opacity: 1;
+            transform: translateY(0);
         }
     </style>
 </head>
@@ -262,6 +307,35 @@
             aesthetic appeal but also performance, accessibility, and long-term usability.
         </p>
     </div>
+    <div class="SWT">
+        <a href="https://wa.me/message/DBVRAMVYZQDFN1" class="btn">Start Working Together</a>
+    </div>
+    <script>
+
+        const elements = [
+            document.querySelector(".p1"),
+            document.querySelector(".web1"),
+            document.querySelector(".web2"),
+            document.querySelector(".web3"),
+            document.querySelector(".web4"),
+            document.querySelector(".web5"),
+            document.querySelector(".web6"),
+            document.querySelector(".p2"),
+            document.querySelector(".SWT")
+        ];
+
+
+        elements.forEach(el => el.classList.add("fade"));
+
+
+        window.addEventListener("load", () => {
+            elements.forEach((el, index) => {
+                setTimeout(() => {
+                    el.classList.add("show");
+                }, index * 200);
+            });
+        });
+    </script>
 </body>
 
 </html>
